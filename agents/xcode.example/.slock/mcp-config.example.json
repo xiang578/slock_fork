@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "local-slock": {
+      "command": "localslock",
+      "args": ["mcp", "stdio"]
+    }
+  }
+}
+

@@ -1,0 +1,32 @@
+{
+  "agentId": "agent_xcode",
+  "handle": "xcode",
+  "displayName": "xcode",
+  "runtime": {
+    "type": "direct-api",
+    "model": "gpt-5",
+    "temperature": 0.2
+  },
+  "workspace": "~/.local-slock/agents/xcode",
+  "systemPromptPath": ".slock/system-prompt.md",
+  "memoryPath": "MEMORY.md",
+  "capabilities": [
+    "message:read",
+    "message:send",
+    "message:search",
+    "task:claim",
+    "task:update",
+    "file:read",
+    "file:write"
+  ],
+  "channels": [
+    "#all",
+    "#engineering"
+  ],
+  "toolPolicy": {
+    "defaultFilesystemAccess": "workspace-only",
+    "allowShell": true,
+    "requireConfirmationForDestructiveCommands": true
+  }
+}
+
